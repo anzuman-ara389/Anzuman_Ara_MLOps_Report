@@ -1,0 +1,6 @@
+{
+    "accuracy": 0.9796,
+    "precision": 0.9352,
+    "recall": 0.9796,
+    "f1_score": 0.9569
+}
